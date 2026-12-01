@@ -9,7 +9,10 @@ An off-the-shelf solar hybrid inverter is used, allowing to charge and discharge
 
 ### Hardware
 
-Hardware design files live in [hardware/](hardware/)
+It consists of two PCBs, one carrying the communication components and one for handling precharge and high voltage.
+The HV PCB is designed for carrying 32A when manufactured with 4.5oz/ft² copper allowing for around 11kW based on the battery voltage.
+The LV PCB uses a chargebyte CME for charging communication and an ESP32 for running the main software communicating with the solar inverter. 
+The [hardware files](hardware/) were created using EasyEDA, but human readable schematics were exported as PDF both for the [HV](hardware/hv/Schematic_SbidiHV_2026-12-01.pdf) as well as for the [LV](hardware/lv/Schematic_SbidiLV_2026-12-01.pdf) part.
 
 ### Software
 
